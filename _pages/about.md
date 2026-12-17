@@ -14,7 +14,7 @@ I’m an Associate Professor of Finance in the Department of Financial Economics
 
 ## Research
 
-My research studies how monetary policy, uncertainty and other shocks shape corporate decisions, and how digital assets interact with the traditional financial system. I also work on financial literacy and on European attitudes toward farmed animal welfare. My work has been published in journals such as *Finance Research Letters*, *International Review of Financial Analysis*, *Business Ethics: A European Review* and *Economics Letters*.
+My research studies how monetary policy, uncertainty and other shocks shape corporate decisions, and how digital assets interact with the traditional financial system. I’m also interested in causal inference, financial literacy and attitudes towards animal welfare. My work has been published in journals such as the *North American Journal of Economics and Finance*, *Finance Research Letters*, *International Review of Financial Analysis*, *Business Ethics: A European Review* and *Economics Letters*.
 
 ## Teaching
 
