@@ -1,5 +1,0 @@
-# Temporary design variant, built into /variants/7-contrast/ by .github/workflows/jekyll.yml
-site_theme: "contrast"
-heading_font: "sans"
-variant_preview: true
-variant_name: "7 · Contrast"

@@ -39,6 +39,11 @@
     "layout/custom"
 ;
 
+/* Colour of the top bar: masthead_color in _config.yml */
+:root {
+  --site-bar-bg: {{ site.masthead_color | default: "#800f14" }};
+}
+
 /* Optional serif headings: set heading_font: "serif" in _config.yml */
 {% if site.heading_font == "serif" %}
 h1, h2, h3, h4, h5, h6,

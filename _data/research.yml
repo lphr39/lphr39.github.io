@@ -9,7 +9,7 @@ publications:
     title: "Currency mismatches in emerging markets: Effects on corporate liquidity, investment dynamics and performance"
     venue: "*The North American Journal of Economics and Finance, 83*, 102597"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1016/j.najef.2026.102597
       - label: Replication files
         url: https://github.com/lphr39/degregorio-et-al-2026
@@ -19,7 +19,7 @@ publications:
     title: "Beneath the surface: The asymmetric effects of unconventional monetary policy on corporate investment"
     venue: "*Finance Research Letters, 61*, 105050"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1016/j.frl.2024.105050
 
   - year: 2024
@@ -27,7 +27,7 @@ publications:
     title: "Quantitative easing and correlation dynamics in the aftermath of the Great Recession: A dynamic conditional correlation with exogenous variables approach"
     venue: "*Bulletin of Economic Research, 76*(4), 994–1006"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1111/boer.12463
 
   - year: 2022
@@ -35,7 +35,7 @@ publications:
     title: "The impact of economic policy uncertainty and monetary policy on R&D investment: An option pricing approach"
     venue: "*Economics Letters, 214*, 110413"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1016/j.econlet.2022.110413
 
   - year: 2021
@@ -43,7 +43,7 @@ publications:
     title: "An ethical defense of cryptocurrencies"
     venue: "*Business Ethics: A European Review, 30*(3), 423–431"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1111/beer.12344
 
   - year: 2021
@@ -51,7 +51,7 @@ publications:
     title: "Monetary policy and corporate investment: A panel-data analysis of transmission mechanisms in contexts of high uncertainty"
     venue: "*International Review of Economics & Finance, 75*, 609–624"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1016/j.iref.2021.04.035
 
   - year: 2020
@@ -59,7 +59,7 @@ publications:
     title: "The demand for Divisia money in the United States: Evidence from the CFS Divisia M3 aggregate"
     venue: "*Applied Economics Letters, 27*(1), 41–45"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1080/13504851.2019.1606403
 
   - year: 2019
@@ -67,7 +67,7 @@ publications:
     title: "The drivers of Bitcoin demand: A short and long-run analysis"
     venue: "*International Review of Financial Analysis, 62*, 21–34"
     links:
-      - label: Paper
+      - label: Read article
         url: https://doi.org/10.1016/j.irfa.2019.01.006
 
 book_chapters:
@@ -76,7 +76,7 @@ book_chapters:
     title: "Why the world needs more immigration"
     venue: "In T. Biram (Ed.), *Migration & Immigration* (pp. 27–28). Independence Educational Publishers"
     links:
-      - label: Book
+      - label: View book
         url: https://books.google.es/books/about/Migration_and_Immigration.html?id=wLyEzAEACAAJ&redir_esc=y
 
 working_papers:
@@ -84,21 +84,21 @@ working_papers:
     authors: "Burgi, C. & de la Horra, L. P."
     title: "Political Uncertainty and Corporate Investment: Evidence from the 2017 Catalonia Referendum"
     links:
-      - label: Working paper
+      - label: Read on SSRN
         url: https://papers.ssrn.com/abstract=6620058
 
   - year: 2026
     authors: "de la Horra, L. P."
     title: "Expanding the Moral Circle? Evidence from European Attitudes Toward Farmed Animal Welfare, 2007–2023"
     links:
-      - label: Working paper
+      - label: Read on SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7543520
 
   - year: 2026
     authors: "de la Horra, L. P., Perote, J., & Vega, P. L."
     title: "Stablecoin Demand and the Pricing of U.S. Treasury Bills"
     links:
-      - label: Working paper
+      - label: Read on SSRN
         url: https://dx.doi.org/10.2139/ssrn.5924585
 
   - year: 2026

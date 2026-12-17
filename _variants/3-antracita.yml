@@ -1,0 +1,6 @@
+# Temporary design variant, built into /variants/3-antracita/ by .github/workflows/jekyll.yml
+site_theme: "burgundy"
+masthead_color: "#24292f"
+heading_font: "sans"
+variant_preview: true
+variant_name: "3 · Barra antracita"

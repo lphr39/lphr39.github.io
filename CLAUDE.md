@@ -2,22 +2,28 @@
 
 This is Luis Pablo de la Horra Ruiz's academic website (Jekyll, Academic Pages template,
 GitHub Pages). It was migrated from Google Sites in December 2026, keeping the old page
-addresses: `/`, `/home` (redirects to `/`), `/cv`, `/research`, `/teaching`, `/in-the-media`.
+addresses: `/`, `/home` (redirects to `/`), `/cv`, `/teaching`, `/in-the-media`. The old
+`/research` page was split into `/publications/` (which `/research` redirects to),
+`/working-papers/` and `/talks/`.
 
 ## Editing content
 
 - Each page is one file in `_pages/` (see README.md for the map). The template's
   collections (`_publications`, `_talks`, `_teaching`, `_portfolio`, `_posts`) are not used.
-- Research: the content is in `_data/research.yml` (publications, book chapters, working
-  papers, work in progress, invited seminars), newest first. A new paper or seminar is one
-  more entry there; `_includes/ref-list.html` turns each entry into a block. Keep the APA-like
-  style: `venue` has the journal and volume in italics (Markdown), links go in `links`.
+- Publications, Working Papers and Talks: the content is in `_data/research.yml`
+  (publications, book_chapters, working_papers, work_in_progress, invited_seminars), newest
+  first. A new paper or seminar is one more entry there; `_includes/ref-list.html` turns each
+  entry into a card. The title links to the first link; `venue` has the journal and volume in
+  italics (Markdown); `note` replaces the year in the card (e.g. a month for talks).
+- Home page: `_pages/about.md` (sections Research, Teaching, Background, Public writing).
 - Teaching: blocks written as HTML (`<div class="tcard">`) inside `_pages/teaching.md`.
   Keep those HTML lines unindented (indented HTML in Markdown becomes a code block).
 - In the media: articles grouped by year under `### YEAR {#yYEAR}`, newest first. When adding
   an article, add the year heading if needed and update the counts in the `year-nav` line.
 - Links to files in `files/` use `{{ site.url }}/files/...`.
-- Styles for these blocks are in `_sass/layout/_custom.scss`, using the theme's CSS variables.
+- Look: `site_theme: "burgundy"` (own palette in `_sass/theme/`) and `masthead_color` (top bar)
+  in `_config.yml`. Styles for the bar, the grey background and the cards are in
+  `_sass/layout/_custom.scss`, using the theme's CSS variables.
 - The site is in English.
 
 ## CV

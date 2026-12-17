@@ -9,19 +9,17 @@ sitemap: false
 
 <!-- Temporary page to compare designs. Remove together with _variants/ once a design is chosen. -->
 
-Página temporal para comparar diseños. Todas las variantes tienen el mismo contenido y la misma plantilla; cambian los colores y la tipografía. En cada una puedes navegar por todas las páginas y probar el modo oscuro con el icono del sol, arriba a la derecha.
+<div class="intro-note" markdown="1">
+Página temporal para comparar diseños. Todas las variantes tienen el mismo contenido y el mismo formato (barra superior de color, fondo gris claro y tarjetas blancas). Cambian el color de la barra y de los acentos, y la letra de los títulos. En cada una puedes navegar por todas las páginas y probar el modo oscuro con el icono del sol, arriba a la derecha.
+</div>
 
+{% assign variants = "|1 · Burdeos (la web principal)|Barra burdeos y acentos en el rojo de tu web de Google Sites. Títulos sin serifa.;2-burdeos-serif|2 · Burdeos con títulos serif|La misma, con títulos en letra serif, como tu web actual.;3-antracita|3 · Barra antracita|Barra gris muy oscuro, como la web de referencia, con acentos burdeos.;4-azul-marino|4 · Azul marino|Barra azul marino y acentos azules." | split: ";" %}
 <div class="refs">
-<article class="ref"><div class="ref__year">0</div><div class="ref__main">
-<p class="ref__title"><a href="{{ base_path }}/">Actual (default)</a></p>
-<p class="ref__venue">Turquesa y gris, títulos sin serifa. Es la que está publicada ahora.</p>
-</div></article>
-{% assign variants = "1-burdeos-clasico|Burdeos clásico|El rojo oscuro de tu web de Google Sites, con títulos en letra serif. Lo más parecido a tu web actual.;2-burdeos|Burdeos|El mismo rojo, con títulos sin serifa. Más moderno.;3-air|Air|Azul sobre fondo gris claro, con el pie de página en color.;4-mint|Mint|Verde menta, fondo claro.;5-sunrise|Sunrise|Naranja cálido.;6-dirt|Dirt|Tonos tierra, con títulos en letra serif.;7-contrast|Contrast|Alto contraste, blanco y negro con acentos fuertes." | split: ";" %}
-{% for v in variants %}{% assign f = v | split: "|" %}
-<article class="ref"><div class="ref__year">{{ forloop.index }}</div><div class="ref__main">
-<p class="ref__title"><a href="{{ base_path }}/variants/{{ f[0] }}/">{{ f[1] }}</a></p>
-<p class="ref__venue">{{ f[2] }}</p>
-<p class="ref__links"><a class="ref__btn" href="{{ base_path }}/variants/{{ f[0] }}/">Home</a><a class="ref__btn" href="{{ base_path }}/variants/{{ f[0] }}/research/">Research</a><a class="ref__btn" href="{{ base_path }}/variants/{{ f[0] }}/teaching/">Teaching</a><a class="ref__btn" href="{{ base_path }}/variants/{{ f[0] }}/in-the-media/">In the media</a></p>
-</div></article>
-{% endfor %}
+{%- for v in variants %}{% assign f = v | split: "|" %}{% if f[0] != "" %}{% capture root %}{{ base_path }}/variants/{{ f[0] }}{% endcapture %}{% else %}{% assign root = base_path %}{% endif %}
+<article class="ref">
+<p class="ref__title"><a href="{{ root }}/">{{ f[1] }}</a></p>
+<p class="ref__meta">{{ f[2] }}</p>
+<p class="ref__links"><a class="ref__btn" href="{{ root }}/">Home</a><a class="ref__btn ref__btn--secondary" href="{{ root }}/publications/">Publications</a><a class="ref__btn ref__btn--secondary" href="{{ root }}/working-papers/">Working Papers</a><a class="ref__btn ref__btn--secondary" href="{{ root }}/teaching/">Teaching</a><a class="ref__btn ref__btn--secondary" href="{{ root }}/in-the-media/">In the media</a></p>
+</article>
+{%- endfor %}
 </div>
