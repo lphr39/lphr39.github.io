@@ -125,6 +125,12 @@ body {
   color: var(--global-base-color) !important;
 }
 
+/* Long URLs shown as link text wrap instead of widening the page on phones */
+.page__content a {
+  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
 /* In the media */
 .media-card {
   margin: 0.5em 0 2em;
