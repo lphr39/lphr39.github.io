@@ -39,4 +39,14 @@ and keep the name, so existing links keep working.
 - Push to `master` triggers `.github/workflows/jekyll.yml` (build + deploy to Pages).
 - Ruby/Jekyll is not installed on Luis's PC, so check changes on the live site after the
   workflow finishes (`gh run list`, `gh run watch`).
-- `url` in `_config.yml` must match the address the site is served from.
+- `url` in `_config.yml` must match the address the site is served from:
+  https://www.luispablodelahorra.com (custom domain set in the repo's Pages settings).
+
+## Domain and DNS
+
+- Domain registered at DonDominio (DonDominio nameservers). Since 17 Dec 2026 the zone has:
+  `www` CNAME `lphr39.github.io`; apex A 185.199.108-111.153 and AAAA 2606:50c0:8000-8003::153;
+  TXT `_github-pages-challenge-lphr39` (GitHub domain verification, keep it).
+- Never touch the mail records (MX, SPF, DKIM, mail/smtp/imap/pop/webmail/autoconfig/
+  autodiscover CNAMEs, SRV): email runs on DonDominio's "Mini" hosting plan.
+- A copy of the zone before the move is in `dns-backup/` (local only, git-ignored).
