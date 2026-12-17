@@ -1,6 +1,0 @@
-# Temporary design variant, built into /variants/2-burdeos-serif/ by .github/workflows/jekyll.yml
-site_theme: "burgundy"
-masthead_color: "#800f14"
-heading_font: "serif"
-variant_preview: true
-variant_name: "2 · Burdeos con títulos serif"

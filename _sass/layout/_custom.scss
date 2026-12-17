@@ -261,18 +261,3 @@ body {
     color: #ffffff !important;
   }
 }
-
-/* Temporary bar shown on design variants (_variants/) */
-.variant-bar {
-  position: relative;
-  z-index: 30;
-  padding: 0.4em 1em;
-  background-color: #222;
-  color: #fff;
-  font-size: 0.8em;
-  text-align: center;
-
-  a {
-    color: #ffd479;
-  }
-}
