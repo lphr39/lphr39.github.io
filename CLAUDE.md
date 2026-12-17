@@ -46,7 +46,10 @@ and keep the name, so existing links keep working.
 
 - Domain registered at DonDominio (DonDominio nameservers). Since 17 Dec 2026 the zone has:
   `www` CNAME `lphr39.github.io`; apex A 185.199.108-111.153 and AAAA 2606:50c0:8000-8003::153;
-  TXT `_github-pages-challenge-lphr39` (GitHub domain verification, keep it).
+  TXT `_github-pages-challenge-lphr39` (GitHub domain verification, keep it); TXT
+  `google-site-verification=...` verifies the Google Search Console domain property (keep it).
 - Never touch the mail records (MX, SPF, DKIM, mail/smtp/imap/pop/webmail/autoconfig/
   autodiscover CNAMEs, SRV): email runs on DonDominio's "Mini" hosting plan.
 - A copy of the zone before the move is in `dns-backup/` (local only, git-ignored).
+- The old Google Sites site was unpublished and moved to the Drive trash on 17 Dec 2026; a
+  local HTML copy is in `old-google-site/` (git-ignored).
