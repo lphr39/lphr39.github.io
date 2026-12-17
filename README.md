@@ -10,8 +10,9 @@ and hosted on GitHub Pages.
 |---|---|
 | Home page (bio) | `_pages/about.md` |
 | CV page | `_pages/cv.md` (shows `files/CV_EN_Luis_Pablo_de_la_Horra.pdf`) |
-| Publications, Working Papers, Talks | `_data/research.yml` (shown by `_pages/publications.md`, `working-papers.md`, `talks.md`) |
-| Teaching | `_pages/teaching.md` |
+| Publications, Working Papers | `_data/research.yml` (shown by `_pages/publications.md`, `working-papers.md`) |
+| Materials | `_pages/materials.md` |
+| Teaching | `_data/teaching.yml` and `_pages/teaching.md` |
 | In the media | `_pages/in-the-media.md` |
 | Top menu | `_data/navigation.yml` |
 | Name, sidebar, profile links, site address | `_config.yml` |

@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "burgundy" # "burgundy" is this site's own; the template also has "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "anthracite" # "anthracite" is this site's own; the template also has "default", "air", "sunrise", "mint", "dirt" and "contrast"
 masthead_color           : "#24292f" # colour of the top bar (anthracite)
 title                    : "Luis Pablo de la Horra Ruiz"
 title_separator          : "-"

@@ -1,8 +1,8 @@
 /* ==========================================================================
    SITE-SPECIFIC STYLES
    Coloured top bar, light grey page with white cards, and the blocks used on
-   Publications / Working Papers / Talks (_includes/ref-list.html), Teaching
-   and In the media. Colours come from CSS variables, so they follow the
+   Publications, Working Papers and Teaching (_includes/ref-list.html), and
+   In the media. Colours come from CSS variables, so they follow the
    palette (site_theme), the bar colour (masthead_color) and dark mode.
    ========================================================================== */
 
@@ -10,12 +10,14 @@
   --site-page-bg: #f3f4f6;
   --site-card-bg: #ffffff;
   --site-card-border: #e1e4e8;
+  --site-on-base: #ffffff; /* text on a background of --global-base-color */
 }
 
 html[data-theme="dark"] {
   --site-page-bg: var(--global-bg-color);
   --site-card-bg: rgba(255, 255, 255, 0.05);
   --site-card-border: rgba(255, 255, 255, 0.15);
+  --site-on-base: #24292f;
 }
 
 html,
@@ -49,11 +51,6 @@ body {
   p {
     margin: 0;
   }
-}
-
-.lead {
-  font-size: 1.15em;
-  line-height: 1.5;
 }
 
 /* Cards: publications, working papers, talks */
@@ -112,7 +109,7 @@ body {
   border: 1px solid var(--global-base-color);
   border-radius: 4px;
   background-color: var(--global-base-color);
-  color: #ffffff !important;
+  color: var(--site-on-base) !important;
   font-size: 0.8em;
   font-weight: 600;
   text-decoration: none !important;
@@ -126,85 +123,6 @@ body {
 .ref__btn--secondary {
   background-color: transparent;
   color: var(--global-base-color) !important;
-}
-
-/* Teaching cards */
-.tgrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1em;
-  margin: 0.5em 0 2em;
-}
-
-.tcard {
-  padding: 1.1em 1.2em;
-  border: 1px solid var(--site-card-border);
-  border-radius: 6px;
-  background-color: var(--site-card-bg);
-
-  p {
-    margin: 0 0 0.35em;
-  }
-}
-
-.tcard--wide {
-  margin: 0.5em 0 2em;
-}
-
-.tcard__icon {
-  color: var(--global-base-color);
-  font-size: 1.4em;
-}
-
-.tcard__title {
-  font-weight: 700;
-  line-height: 1.3;
-}
-
-.tcard__meta {
-  font-size: 0.9em;
-}
-
-.tcard__tag {
-  display: inline-block;
-  margin-top: 0.4em !important;
-  padding: 0.1em 0.7em;
-  border-radius: 999px;
-  background-color: rgba(127, 127, 127, 0.15);
-  font-size: 0.8em;
-  white-space: nowrap;
-}
-
-.tcard__list {
-  margin: 0.5em 0 0;
-  font-size: 0.9em;
-}
-
-.tstats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1em;
-  margin: 0.5em 0 1em;
-}
-
-.tstat {
-  display: flex;
-  align-items: baseline;
-  gap: 0.4em;
-  padding: 0.5em 1.1em;
-  border: 1px solid var(--site-card-border);
-  border-radius: 6px;
-  background-color: var(--site-card-bg);
-}
-
-.tstat__num {
-  color: var(--global-base-color);
-  font-size: 1.8em;
-  font-weight: bold;
-}
-
-.tstat__label {
-  font-size: 0.9em;
 }
 
 /* In the media */
@@ -258,6 +176,6 @@ body {
 
   &:hover {
     background-color: var(--global-base-color);
-    color: #ffffff !important;
+    color: var(--site-on-base) !important;
   }
 }
