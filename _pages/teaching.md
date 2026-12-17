@@ -31,7 +31,6 @@ author_profile: true
 
 <div class="refs">
 <article class="ref">
-<p class="ref__title">12 bachelor’s theses and 12 master’s theses</p>
 <p class="ref__meta">At the University of Valladolid, I have supervised 12 theses in bachelor’s degree programmes in Business Administration, Economics, and Finance, Banking and Insurance, and 12 theses in master’s degree programmes in Secondary, Upper Secondary and Vocational Education Teaching (Economics specialization) and Business Administration (MBA).</p>
 </article>
 </div>
