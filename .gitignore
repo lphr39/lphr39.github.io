@@ -27,3 +27,6 @@ assets/js/main.min.js
 
 # CV source (LaTeX), kept locally only
 cv/
+
+# Local copies of the DNS zone (rollback reference)
+dns-backup/
