@@ -18,11 +18,11 @@ My research studies how monetary policy, uncertainty and other shocks shape corp
 
 ## Teaching
 
-I teach financial markets, financial economics and investments in bachelor’s, master’s and MBA programmes at the University of Valladolid. I co-supervise a PhD thesis at the University of Chile and have supervised 24 bachelor’s and master’s theses.
+I teach financial markets, financial economics and investments in bachelor’s, master’s and MBA programmes at the University of Valladolid. I co-supervise a PhD thesis at the University of Chile and have supervised bachelor’s and master’s theses.
 
 ## Background
 
-I received my PhD in Business Economics from the University of Valladolid in 2021 (summa cum laude, International Mention). My thesis received the AECA–Royal Academy of Doctors of Spain Award for the Best Thesis in Economics and Business. I have been a visiting researcher at University College Dublin, the University of Chile and the University of Innsbruck.
+I received my PhD in Business Economics from the University of Valladolid in 2021 (summa cum laude, International Mention). My thesis received the AECA–Royal Academy of Doctors of Spain Award for the Best Thesis in Economics and Business. In 2026, our paper on stablecoin demand and the pricing of U.S. Treasury bills received the CNMV Award for the Best Paper on Securities Markets and Their Regulation or Supervision at the XXXIII Finance Forum. I have been a visiting researcher at University College Dublin, the University of Chile and the University of Innsbruck.
 
 ## Public writing
 
