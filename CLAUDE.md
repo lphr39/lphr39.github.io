@@ -21,6 +21,8 @@ addresses: `/`, `/home` (redirects to `/`), `/cv`, `/teaching`, `/in-the-media`.
   `_pages/teaching.md`. Keep HTML lines unindented (indented HTML in Markdown becomes code).
 - In the media: articles grouped by year under `### YEAR {#yYEAR}`, newest first. When adding
   an article, add the year heading if needed and update the counts in the `year-nav` line.
+  Dead links point to a verified Wayback Machine copy and end in "(archived)"; articles with
+  no copy have no link. Never link to esflspain.org (the domain now serves a gambling site).
 - Links to files in `files/` use `{{ site.url }}/files/...`.
 - Look: sober, monochrome. `site_theme: "anthracite"` (own palette in `_sass/theme/`) and `masthead_color` (top bar)
   in `_config.yml`. Styles for the bar, the grey background and the cards are in
