@@ -25,11 +25,10 @@ package-lock.json
 # Ignore the main.min.js since it should be built as part of jekyll-build.yml
 assets/js/main.min.js
 
-# CV source (LaTeX), kept locally only
+# Local-only files: never committed (this repository is public)
+MEMORY.md
+SESSION_REPORT.md
+quality_reports/
 cv/
-
-# Local copies of the DNS zone (rollback reference)
 dns-backup/
-
-# Local copy of the old Google Sites pages (HTML, saved 2026-12-17)
 old-google-site/
