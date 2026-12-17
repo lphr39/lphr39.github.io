@@ -1,0 +1,24 @@
+# Content of the Teaching page (_pages/teaching.md), shown with _includes/ref-list.html.
+# Fields: title, venue (programme and university), note (shown after the venue).
+
+current_courses:
+  - title: "Fundamentals of Financial Economics"
+    venue: "Bachelor’s in Business Administration, University of Valladolid"
+    note: "Course language: Spanish"
+
+  - title: "Financial Markets and Institutions"
+    venue: "Bachelor’s in Finance, Banking and Insurance, University of Valladolid"
+    note: "Course language: Spanish"
+
+  - title: "Financial Assets and Investments"
+    venue: "MBA, University of Valladolid"
+    note: "Course language: Spanish"
+
+  - title: "Business Economics"
+    venue: "Master’s in Secondary, Upper Secondary and Vocational Education Teaching, University of Valladolid"
+    note: "Course language: Spanish"
+
+short_courses:
+  - title: "Journey to the Heart of the Financial System: Markets, Institutions, and Financial Crises"
+    venue: "XXVI International Week (2024), University of Chile. 15 hours"
+    note: "Course language: Spanish"

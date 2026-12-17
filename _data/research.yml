@@ -114,6 +114,7 @@ work_in_progress:
     authors: "Rodríguez-Fajardo, L., Margaretic, P., Bernales, A., & de la Horra, L. P."
     title: "Parental education and the calibration of financial knowledge"
 
+# Not shown on the site at the moment (the Talks page became Materials). Kept for reuse.
 invited_seminars:
   - year: 2026
     title: "Stablecoin Demand and the Pricing of U.S. Treasury Bills"
