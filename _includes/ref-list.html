@@ -1,0 +1,27 @@
+{%- comment -%}
+  Renders a list of research items (from _data/research.yml) as blocks.
+  Usage: {% include ref-list.html items=site.data.research.publications %}
+  Lines start at column 0 on purpose: indented HTML inside Markdown pages can turn into code blocks.
+{%- endcomment -%}
+<div class="refs">
+{%- for item in include.items %}
+<article class="ref">
+<div class="ref__year">{{ item.year }}</div>
+<div class="ref__main">
+<p class="ref__title">{{ item.title }}</p>
+{%- if item.authors %}
+<p class="ref__authors">{{ item.authors | replace: "de la Horra, L. P.", "<strong>de la Horra, L. P.</strong>" }}</p>
+{%- endif %}
+{%- if item.venue %}
+<p class="ref__venue">{{ item.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+{%- endif %}
+{%- if item.note %}
+<p class="ref__note">{{ item.note }}</p>
+{%- endif %}
+{%- if item.links %}
+<p class="ref__links">{% for link in item.links %}<a class="ref__btn" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+{%- endif %}
+</div>
+</article>
+{%- endfor %}
+</div>

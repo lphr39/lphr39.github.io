@@ -1,0 +1,5 @@
+# Temporary design variant, built into /variants/3-air/ by .github/workflows/jekyll.yml
+site_theme: "air"
+heading_font: "sans"
+variant_preview: true
+variant_name: "3 · Air"

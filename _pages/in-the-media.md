@@ -8,17 +8,35 @@ author_profile: true
 
 ## Interviews
 
-- [Interview on the rise of the far right in Spain (2018). BBC World Service’s *Newsday* (from minute 14:40)]({{ base_path }}/files/bbc-newsday-2018-10-25.mp3).
+<div class="media-card">
+<p class="media-card__title"><i class="fas fa-microphone" aria-hidden="true"></i> Interview on the rise of the far right in Spain (2018)</p>
+<p class="media-card__meta">BBC World Service’s <em>Newsday</em> · from minute 14:40</p>
+<audio controls preload="none" src="{{ site.url }}/files/bbc-newsday-2018-10-25.mp3#t=880"></audio>
+<p class="media-card__meta"><a href="{{ site.url }}/files/bbc-newsday-2018-10-25.mp3">Download the audio (MP3)</a></p>
+</div>
 
 ## Articles
 
 **Note:** Some of the links may no longer be accessible, as the original websites have since been discontinued or restructured.
 
+<p class="year-nav"><a class="year-nav__item" href="#y2024">2024 <span>(1)</span></a> <a class="year-nav__item" href="#y2023">2023 <span>(1)</span></a> <a class="year-nav__item" href="#y2021">2021 <span>(3)</span></a> <a class="year-nav__item" href="#y2020">2020 <span>(14)</span></a> <a class="year-nav__item" href="#y2019">2019 <span>(55)</span></a> <a class="year-nav__item" href="#y2018">2018 <span>(56)</span></a> <a class="year-nav__item" href="#y2017">2017 <span>(23)</span></a> <a class="year-nav__item" href="#y2016">2016 <span>(5)</span></a></p>
+
+### 2024 {#y2024}
+
 - ‘Rethinking Thinking.’ Law & Liberty, 11 April 2024, [https://lawliberty.org/rethinking-thinking/](https://lawliberty.org/rethinking-thinking/).
+
+### 2023 {#y2023}
+
 - ‘Milei’s Policy Challenges.’ Law & Liberty, 24 November 2023, [https://lawliberty.org/mileis-policy-challenges/](https://lawliberty.org/mileis-policy-challenges/).
+
+### 2021 {#y2021}
+
 - ‘Modern Monetary is a bunk and would lead to disaster’. The American Conservative, 7 Sep. 2021, [https://www.theamericanconservative.com/modern-monetary-theory-is-bunk-and-would-lead-to-disaster/](https://www.theamericanconservative.com/modern-monetary-theory-is-bunk-and-would-lead-to-disaster/).
 - ‘In Defense of Short Selling.’ Austrian Economics Center, 16 Mar. 2021, [https://www.austriancenter.com/short-selling/](https://www.austriancenter.com/short-selling/).
 - ‘Classical liberalism and effective altruism.’ Austrian Economics Center, 25 Jan. 2021, [https://www.austriancenter.com/classical-liberalism-and-effective-altruism/](https://www.austriancenter.com/classical-liberalism-and-effective-altruism/).
+
+### 2020 {#y2020}
+
 - ‘Deflation: friend or foe?’. Austrian Economics Center, 16 Dec. 2020, [https://www.austriancenter.com/deflation-friend-or-foe/](https://www.austriancenter.com/deflation-friend-or-foe/).
 - ‘Sometimes the best thing to do on election day is to stay at home.’ CapX, 19 Nov. 2020, [https://www.capx.co/sometimes-the-best-thing-to-do-on-election-day-is-to-stay-at-home/](https://www.capx.co/sometimes-the-best-thing-to-do-on-election-day-is-to-stay-at-home/).
 - ‘The Biases of Central Bank Research Papers’. Austrian Economics Center, 4 Nov. 2020, [https://www.austriancenter.com/biases-of-central-bank-research-papers/](https://www.austriancenter.com/biases-of-central-bank-research-papers/).
@@ -33,6 +51,9 @@ author_profile: true
 - ‘The Gender Pay Gap Is Misleading.’ Austrian Economics Center, 9 Mar. 2020, [www.austriancenter.com/the-gender-pay-gap-is-misleading/](http://www.austriancenter.com/the-gender-pay-gap-is-misleading/).
 - ‘Why Cuba’s Infant Mortality Rate Is So Low.’ FEE.org, 25 January 2020, [https://fee.org/articles/why-cubas-infant-mortality-rate-is-so-low/](https://fee.org/articles/why-cubas-infant-mortality-rate-is-so-low/).
 - ‘Spain Swaps the Frying Pan for the Fire.’ CapX, 8 Jan. 2020, [www.capx.co/spain-swaps-the-frying-pan-for-the-fire/](http://www.capx.co/spain-swaps-the-frying-pan-for-the-fire/).
+
+### 2019 {#y2019}
+
 - ‘Más Allá Del Cambio Climático: Tres Contribuciones De Nordhaus a La Ciencia Económica.’ Instituto Juan De Mariana, 18 Dec. 2019, [https://juandemariana.org/mas-alla-del-cambio-climatico-tres-contribuciones-de-nordhaus-a-la-ciencia-economica/](https://juandemariana.org/mas-alla-del-cambio-climatico-tres-contribuciones-de-nordhaus-a-la-ciencia-economica/).
 - ‘Immigration and Innovation: Two Sides of the Same Coin.’ Austrian Economics Center, 18 Dec. 2019, [www.austriancenter.com/immigration-and-innovation-two-sides-of-the-same-coin/](http://www.austriancenter.com/immigration-and-innovation-two-sides-of-the-same-coin/).
 - ‘Rafael Leónidas Trujillo: the dictator who inspired a Nobel Prize.’ Values4Europe, 13 November 2019, [https://www.values4europe.com/blog/rafael-le-nidas-trujillo-the-dictator-who-inspired-a-nobel-prize-260/?blogger=luis-pablo-de-la-horra-169](https://www.values4europe.com/blog/rafael-le-nidas-trujillo-the-dictator-who-inspired-a-nobel-prize-260/?blogger=luis-pablo-de-la-horra-169).
@@ -88,6 +109,9 @@ author_profile: true
 - ‘A European Central Bank Primer (IV): Transmission Mechanisms of Monetary Policy.’ Values4Europe, 10 Jan. 2019, [www.values4europe.com/en/blog/a-european-central-bank-primer-iv-transmission-mechanisms-of-monetary-policy-170/](http://www.values4europe.com/en/blog/a-european-central-bank-primer-iv-transmission-mechanisms-of-monetary-policy-170/).
 - ‘Are We Witnessing the End of the Bitcoin Era?’ Intellectual Takeout, 8 Jan. 2019, [www.intellectualtakeout.org/article/are-we-witnessing-end-bitcoin-era](http://www.intellectualtakeout.org/article/are-we-witnessing-end-bitcoin-era).
 - ‘A European Central Bank Primer (III): Unconventional Monetary Policy Tools.’ Values4Europe, 3 Jan. 2019, [www.values4europe.com/en/blog/a-european-central-bank-primer-iii-unconventional-monetary-policy-tools-165/](http://www.values4europe.com/en/blog/a-european-central-bank-primer-iii-unconventional-monetary-policy-tools-165/).
+
+### 2018 {#y2018}
+
 - ‘Human Freedom Index 2018.’ Intellectual Takeout, 27 Dec. 2018, [www.intellectualtakeout.org/article/human-freedom-index-2018](http://www.intellectualtakeout.org/article/human-freedom-index-2018).
 - ‘A European Central Bank Primer (II): How Does the ECB Conduct Monetary Policy?.’ Values4Europe, 21 Dec. 2018, [www.values4europe.com/en/blog/a-european-central-bank-primer-ii-how-does-the-ecb-conduct-monetary-policy-163/](http://www.values4europe.com/en/blog/a-european-central-bank-primer-ii-how-does-the-ecb-conduct-monetary-policy-163/).
 - ‘Three Times Keynes Was Not a Keynesian.’ Intellectual Takeout, 20 Dec. 2018, [www.intellectualtakeout.org/article/three-times-keynes-was-not-keynesian](http://www.intellectualtakeout.org/article/three-times-keynes-was-not-keynesian).
@@ -144,6 +168,9 @@ author_profile: true
 - ‘A New Fed Chairman for a New Economy.’ The American Conservative, 6 Feb. 2018, [www.theamericanconservative.com/articles/a-new-fed-chairman-for-a-new-economy/](http://www.theamericanconservative.com/articles/a-new-fed-chairman-for-a-new-economy/).
 - ‘Catalonia's Groundhog Day.’ Blogactiv.eu, 22 Jan. 2018, [www.guests.blogactiv.eu/2018/01/22/catalonias-groundhog-day/](http://www.guests.blogactiv.eu/2018/01/22/catalonias-groundhog-day/).
 - ‘A European Monetary Fund: an Old, Bad Idea.’ Blogactiv.eu, 5 Jan. 2018, [www.guests.blogactiv.eu/2018/01/05/an-european-monetary-fund-an-old-bad-idea/](http://www.guests.blogactiv.eu/2018/01/05/an-european-monetary-fund-an-old-bad-idea/).
+
+### 2017 {#y2017}
+
 - ‘Refugees Are a Boon - Not a Burden.’ CapX, 14 Dec. 2017, [www.capx.co/refugees-are-a-boon-not-a-burden/](http://www.capx.co/refugees-are-a-boon-not-a-burden/).
 - ‘What Should the Objective of the Firm Be?’ Speak Freely, 26 Nov. 2017, [www.speakfreely.today/2017/11/26/what-should-the-objective-of-the-firm-be/](http://www.speakfreely.today/2017/11/26/what-should-the-objective-of-the-firm-be/).
 - ‘Republican Tax Reform: Feast Today, Famine Tomorrow.’ The American Conservative, 22 Nov. 2017, [www.theamericanconservative.com/articles/republican-tax-reform-feast-today-famine-tomorrow/](http://www.theamericanconservative.com/articles/republican-tax-reform-feast-today-famine-tomorrow/).
@@ -167,6 +194,9 @@ author_profile: true
 - ‘Contra El Desempleo, Flexibilidad Laboral: El Mercado De Trabajo En Dinamarca.’ SFL España, 17 Feb. 2017, [www.esflspain.org/el-mercado-de-trabajo-en-dinamarca/](http://www.esflspain.org/el-mercado-de-trabajo-en-dinamarca/).
 - ‘Labor Flexibility Beats Unemployment: a Closer Look at the Labor Market in Denmark.’ Adam Smith Institute, 11 Jan. 2017, [www.adamsmith.org/blog/labor-flexibility-beats-unemployment-a-closer-look-at-the-labor-market-in-denmark](http://www.adamsmith.org/blog/labor-flexibility-beats-unemployment-a-closer-look-at-the-labor-market-in-denmark).
 - ‘Public Ed Gets Schooled in Developing Countries.’ Foundation for Economic Education, 4 Jan. 2017, [www.fee.org/articles/public-ed-gets-schooled-in-developing-countries/](http://www.fee.org/articles/public-ed-gets-schooled-in-developing-countries/).
+
+### 2016 {#y2016}
+
 - ‘Misconceptions about the Nordic Economies.’ Institute of Economic Affairs, 24 Oct. 2016, [www.iea.org.uk/misconceptions-about-the-nordic-economies/](http://www.iea.org.uk/misconceptions-about-the-nordic-economies/).
 - ‘Economic Growth in the US in the Aftermath of the Great Recession: What's behind the Sluggish Recovery?’ Speak Freely, 22 Oct. 2016, [www.speakfreely.today/2016/10/22/economic-growth-us-sluggish-recovery/](http://www.speakfreely.today/2016/10/22/economic-growth-us-sluggish-recovery/).
 - ‘Who Is Gary Johnson?’ Speak Freely, 8 Sept. 2016, [www.speakfreely.today/2016/09/08/who-is-gary-johnson/](http://www.speakfreely.today/2016/09/08/who-is-gary-johnson/).

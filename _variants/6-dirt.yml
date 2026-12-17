@@ -1,0 +1,5 @@
+# Temporary design variant, built into /variants/6-dirt/ by .github/workflows/jekyll.yml
+site_theme: "dirt"
+heading_font: "serif"
+variant_preview: true
+variant_name: "6 · Dirt"
