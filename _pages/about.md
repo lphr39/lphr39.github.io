@@ -14,11 +14,11 @@ I’m an Associate Professor of Finance in the Department of Financial Economics
 
 ## Research
 
-My research studies how monetary policy, uncertainty and other shocks shape corporate decisions, and how digital assets interact with the traditional financial system. My paper on stablecoin demand and the pricing of U.S. Treasury bills received the CNMV Award for the Best Paper on Securities Markets and Their Regulation or Supervision at the XXXIII Finance Forum (2026). I also work on financial literacy and on European attitudes toward farmed animal welfare. My work has been published in journals such as *Finance Research Letters*, *International Review of Financial Analysis*, *Business Ethics: A European Review* and *Economics Letters*. See [Publications]({{ base_path }}/publications/) and [Working Papers]({{ base_path }}/working-papers/).
+My research studies how monetary policy, uncertainty and other shocks shape corporate decisions, and how digital assets interact with the traditional financial system. I also work on financial literacy and on European attitudes toward farmed animal welfare. My work has been published in journals such as *Finance Research Letters*, *International Review of Financial Analysis*, *Business Ethics: A European Review* and *Economics Letters*.
 
 ## Teaching
 
-I teach financial markets, financial economics and investments in bachelor’s, master’s and MBA programmes at the University of Valladolid. I co-supervise a PhD thesis at the University of Chile and have supervised 24 bachelor’s and master’s theses. See [Teaching]({{ base_path }}/teaching/).
+I teach financial markets, financial economics and investments in bachelor’s, master’s and MBA programmes at the University of Valladolid. I co-supervise a PhD thesis at the University of Chile and have supervised 24 bachelor’s and master’s theses.
 
 ## Background
 
@@ -26,4 +26,4 @@ I received my PhD in Business Economics from the University of Valladolid in 202
 
 ## Public writing
 
-I also write about economics and public policy for general audiences, in outlets such as *Law & Liberty*, *The American Conservative* and *CapX*. See [In the media]({{ base_path }}/in-the-media/).
+I also write about economics and public policy for general audiences, in outlets such as *Law & Liberty*, *The American Conservative* and *CapX*.
