@@ -1,0 +1,5 @@
+# Temporary design variant, built into /variants/5-sunrise/ by .github/workflows/jekyll.yml
+site_theme: "sunrise"
+heading_font: "sans"
+variant_preview: true
+variant_name: "5 · Sunrise"

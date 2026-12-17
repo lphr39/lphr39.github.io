@@ -6,14 +6,18 @@ addresses: `/`, `/home` (redirects to `/`), `/cv`, `/research`, `/teaching`, `/i
 
 ## Editing content
 
-- Each page is one Markdown file in `_pages/` (see README.md for the map). The template's
-  collections (`_publications`, `_talks`, `_teaching`, `_portfolio`, `_posts`) are not used:
-  a new paper, seminar or article is one more list item in the matching page.
-- Keep the existing citation style on the Research page (APA-like, journal and volume in
-  italics, `\[[Paper](https://doi.org/...)\]` after the reference). Escape literal square
-  brackets as `\[` and `\]`.
-- In the media: newest article first, same format as the existing items.
-- Pages that link to files use `{% include base_path %}` and `{{ base_path }}/files/...`.
+- Each page is one file in `_pages/` (see README.md for the map). The template's
+  collections (`_publications`, `_talks`, `_teaching`, `_portfolio`, `_posts`) are not used.
+- Research: the content is in `_data/research.yml` (publications, book chapters, working
+  papers, work in progress, invited seminars), newest first. A new paper or seminar is one
+  more entry there; `_includes/ref-list.html` turns each entry into a block. Keep the APA-like
+  style: `venue` has the journal and volume in italics (Markdown), links go in `links`.
+- Teaching: blocks written as HTML (`<div class="tcard">`) inside `_pages/teaching.md`.
+  Keep those HTML lines unindented (indented HTML in Markdown becomes a code block).
+- In the media: articles grouped by year under `### YEAR {#yYEAR}`, newest first. When adding
+  an article, add the year heading if needed and update the counts in the `year-nav` line.
+- Links to files in `files/` use `{{ site.url }}/files/...`.
+- Styles for these blocks are in `_sass/layout/_custom.scss`, using the theme's CSS variables.
 - The site is in English.
 
 ## CV

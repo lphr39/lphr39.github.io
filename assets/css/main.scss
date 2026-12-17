@@ -34,5 +34,17 @@
 
     "layout/page",
     "layout/archive",
-    "layout/sidebar"
+    "layout/sidebar",
+
+    "layout/custom"
 ;
+
+/* Optional serif headings: set heading_font: "serif" in _config.yml */
+{% if site.heading_font == "serif" %}
+h1, h2, h3, h4, h5, h6,
+.page__title,
+.author__name,
+.masthead__menu-item--lg a {
+  font-family: $serif;
+}
+{% endif %}
