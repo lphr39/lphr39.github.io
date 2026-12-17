@@ -30,3 +30,6 @@ cv/
 
 # Local copies of the DNS zone (rollback reference)
 dns-backup/
+
+# Local copy of the old Google Sites pages (HTML, saved 2026-12-17)
+old-google-site/
