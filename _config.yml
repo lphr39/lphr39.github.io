@@ -154,6 +154,11 @@ exclude:
   - node_modules
   - Rakefile
   - README
+  - README.md
+  - CLAUDE.md
+  - MEMORY.md
+  - SESSION_REPORT.md
+  - quality_reports
   - tmp
   - vendor
 keep_files:
