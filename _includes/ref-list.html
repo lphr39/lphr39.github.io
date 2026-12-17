@@ -1,27 +1,23 @@
 {%- comment -%}
-  Renders a list of research items (from _data/research.yml) as blocks.
+  Renders a list of items from _data/research.yml as cards.
   Usage: {% include ref-list.html items=site.data.research.publications %}
+         {% include ref-list.html items=site.data.research.working_papers kind="Working paper" %}
+  The title links to the first link of the item. The meta line shows the venue
+  (or `kind` when there is no venue) and the date (`note`, or else `year`).
   Lines start at column 0 on purpose: indented HTML inside Markdown pages can turn into code blocks.
 {%- endcomment -%}
 <div class="refs">
 {%- for item in include.items %}
+{%- assign main_link = item.links | first %}
 <article class="ref">
-<div class="ref__year">{{ item.year }}</div>
-<div class="ref__main">
-<p class="ref__title">{{ item.title }}</p>
+<p class="ref__title">{% if main_link %}<a href="{{ main_link.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</p>
 {%- if item.authors %}
 <p class="ref__authors">{{ item.authors | replace: "de la Horra, L. P.", "<strong>de la Horra, L. P.</strong>" }}</p>
 {%- endif %}
-{%- if item.venue %}
-<p class="ref__venue">{{ item.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
-{%- endif %}
-{%- if item.note %}
-<p class="ref__note">{{ item.note }}</p>
-{%- endif %}
+<p class="ref__meta">{% if item.venue %}{{ item.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% elsif include.kind %}{{ include.kind }}{% endif %} · {{ item.note | default: item.year }}</p>
 {%- if item.links %}
-<p class="ref__links">{% for link in item.links %}<a class="ref__btn" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+<p class="ref__links">{% for link in item.links %}<a class="ref__btn{% unless forloop.first %} ref__btn--secondary{% endunless %}" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
 {%- endif %}
-</div>
 </article>
 {%- endfor %}
 </div>

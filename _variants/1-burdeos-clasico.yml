@@ -1,5 +1,0 @@
-# Temporary design variant, built into /variants/1-burdeos-clasico/ by .github/workflows/jekyll.yml
-site_theme: "burgundy"
-heading_font: "serif"
-variant_preview: true
-variant_name: "1 · Burdeos clásico"

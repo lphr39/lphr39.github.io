@@ -8,7 +8,8 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "burgundy" # "burgundy" and "navy" are this site's own; the template also has "default", "air", "sunrise", "mint", "dirt" and "contrast"
+masthead_color           : "#800f14" # colour of the top bar
 title                    : "Luis Pablo de la Horra Ruiz"
 title_separator          : "-"
 name                     : &name "Luis Pablo de la Horra Ruiz"
