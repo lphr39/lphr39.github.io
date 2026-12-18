@@ -1,5 +1,5 @@
 ---
-title: "Working Papers and Work in Progress"
+title: "Working papers and work in progress"
 permalink: /working-papers/
 author_profile: true
 ---

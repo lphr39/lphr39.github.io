@@ -26,7 +26,7 @@ account, billing or administrative information. That goes in the local tracking 
 
 - Each page is one file in `_pages/` (see README.md for the map). The template's
   collections (`_publications`, `_talks`, `_teaching`, `_portfolio`, `_posts`) are not used.
-- Publications and Working Papers: content in `_data/research.yml` (publications,
+- Publications and Working papers: content in `_data/research.yml` (publications,
   book_chapters, working_papers, work_in_progress; invited_seminars is kept but not shown),
   newest first. `_includes/ref-list.html` turns each entry into a card. The title links to the
   first link; `venue` has the journal and volume in italics (Markdown); `note` replaces the
