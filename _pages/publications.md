@@ -11,7 +11,7 @@ redirect_from:
 <!-- The content of this page is in _data/research.yml -->
 
 <div class="intro-note" markdown="1">
-Journal articles and book chapters, most recent first. For working papers and work in progress, see [Working Papers]({{ base_path }}/working-papers/).
+Journal articles and book chapters, most recent first. For working papers and work in progress, see [Working papers]({{ base_path }}/working-papers/).
 </div>
 
 ## Journal articles
