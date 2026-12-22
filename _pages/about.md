@@ -22,7 +22,7 @@ I teach financial markets, financial economics and investments in bachelor’s, 
 
 ## Background
 
-I received my PhD in Business Economics from the University of Valladolid in 2021 (summa cum laude, International Mention). My thesis received the AECA–Royal Academy of Doctors of Spain Award for the Best Thesis in Economics and Business. In 2026, our paper on stablecoin demand and the pricing of U.S. Treasury bills received the CNMV Award for the Best Paper on Securities Markets and Their Regulation or Supervision at the XXXIII Finance Forum. I have been a visiting researcher at University College Dublin, the University of Chile and the University of Innsbruck.
+I hold a PhD in Business Economics from the University of Valladolid (2021, summa cum laude, International Mention). My thesis won the AECA–Royal Academy of Doctors of Spain Award for the Best Thesis in Economics and Business. In 2026, our paper “Stablecoin Demand and the Pricing of U.S. Treasury Bills” received the CNMV Award for the Best Paper on Securities Markets and Their Regulation or Supervision at the XXXIII Finance Forum. I have been a visiting researcher at University College Dublin, the University of Chile and the University of Innsbruck.
 
 ## Public writing
 
