@@ -26,4 +26,4 @@ I hold a PhD in Business Economics from the University of Valladolid (2021, summ
 
 ## Public writing
 
-I also write about economics and public policy for general audiences, in outlets such as *Law & Liberty*, *The American Conservative* and *CapX*.
+My writing on economics and public policy for general audiences has been featured in outlets such as *Law & Liberty*, *The American Conservative* and *CapX*.
